@@ -1,0 +1,6 @@
+@EF_For_Fun_HostAddress = http://localhost:5051
+
+GET {{EF_For_Fun_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
